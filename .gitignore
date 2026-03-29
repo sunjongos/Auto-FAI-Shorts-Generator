@@ -1,0 +1,19 @@
+# Environments
+.env
+
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Output and temp files
+temp_shorts/
+*.mp4
+*.m4a
+*.wav
+*.srt
+
+# Virtual Environments
+venv/
+env/
+.venv/
